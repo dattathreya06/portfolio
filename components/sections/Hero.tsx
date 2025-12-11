@@ -95,9 +95,10 @@ export function Hero() {
                     <div className="relative w-[300px] h-[300px] md:w-[400px] md:h-[400px]">
                         <div className="absolute inset-0 bg-gradient-to-tr from-primary to-accent rounded-full opacity-20 blur-3xl animate-blob"></div>
                         <Image
-                            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop"
+                            src="/profile_placeholder.png"
                             alt="K N M Dattathreya"
                             fill
+                            sizes="(max-width: 768px) 300px, 400px"
                             className="object-cover rounded-full border-4 border-background shadow-2xl z-10"
                             priority
                         />
